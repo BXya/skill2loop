@@ -1,0 +1,13 @@
+{
+  "hook_event_name": "Stop",
+  "session_id": "session_cover_hook_001",
+  "transcript_path": "tests/fixtures/transcripts/codex_cover_transcript.jsonl",
+  "skill_name": "video-cover-maker",
+  "skill_path": "/tmp/skills/video-cover-maker",
+  "invocation_type": "explicit",
+  "status": "accepted",
+  "rounds_to_acceptance": 2,
+  "task_summary": "Hook fixture: 从 Loop Engineering 视频制作封面。",
+  "inputs": ["input.mov"],
+  "outputs": ["cover.png"]
+}

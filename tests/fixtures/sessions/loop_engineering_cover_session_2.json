@@ -1,0 +1,38 @@
+{
+  "run_id": "run_cover_002",
+  "skill_name": "video-cover-maker",
+  "skill_version": "sha256:sample-cover-skill-v1",
+  "invocation_type": "explicit",
+  "task_summary": "为 Loop Engineering 口播视频制作第二版封面图。",
+  "status": "accepted",
+  "rounds_to_acceptance": 2,
+  "inputs": ["fixtures/videos/loop_engineering_take2.mov"],
+  "outputs": ["outputs/cover-take2-final.png"],
+  "created_at": "2026-06-24T11:15:00+08:00",
+  "transcript": [
+    {
+      "role": "assistant",
+      "type": "candidate",
+      "step": "frame_selection",
+      "text": "我抽取 16 个候选帧，并按脸部尺度、光线、背景干净程度排序。"
+    },
+    {
+      "role": "assistant",
+      "type": "decision",
+      "step": "frame_selection",
+      "text": "选择 00:00:48.7，因为脸部占比更高，眼神稳定，背景较干净。"
+    },
+    {
+      "role": "user",
+      "type": "feedback",
+      "step": "frame_selection",
+      "text": "这次好多了，但第一张还是有点太暗。"
+    },
+    {
+      "role": "assistant",
+      "type": "revision",
+      "step": "frame_selection",
+      "text": "我换用亮度更高的候选帧，并对面部区域做轻微提亮。"
+    }
+  ]
+}

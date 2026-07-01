@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+.env
+.env.*
+!.env.example
+.skill2loop-store/
+.skill2loop-smoke-store/
+.skill2loop-e2e-store/
+.skill2loop-content-sample-store/
+.skill2loop-claude-store/

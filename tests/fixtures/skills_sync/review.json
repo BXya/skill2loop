@@ -1,0 +1,56 @@
+{
+  "change_id": "20260625T010000Z-test-change",
+  "created_at": "2026-06-25T01:00:00Z",
+  "event": {
+    "added_count": 0,
+    "after_tree_hash": "after",
+    "before_tree_hash": "before",
+    "change_id": "20260625T010000Z-test-change",
+    "changed_path": "/tmp/example/SKILL.md",
+    "deleted_count": 0,
+    "detected_at": "2026-06-25T01:00:00Z",
+    "modified_count": 1,
+    "reason": "test",
+    "renamed_candidate_count": 0,
+    "skill_id": "skill:codex-skills:1234567890abcdef",
+    "skill_name": "example-skill",
+    "skill_root": "/tmp/example",
+    "source_system": "codex-skills",
+    "status": "dirty"
+  },
+  "paths": {
+    "change_json": "/tmp/state/changes/20260625T010000Z-test-change/change.json",
+    "decision_json": "/tmp/state/reviews/review-001/decision.json",
+    "diff_patch": "/tmp/state/changes/20260625T010000Z-test-change/diff.patch",
+    "review_json": "/tmp/state/reviews/review-001/review.json",
+    "review_md": "/tmp/state/reviews/review-001/review.md"
+  },
+  "review_id": "review-001",
+  "reviewer": {
+    "allowed_decisions": [
+      "accept_commit",
+      "needs_human_review",
+      "reject",
+      "ignore"
+    ],
+    "kind": "codex-worker",
+    "required_json_fields": [
+      "decision",
+      "risk_level",
+      "commit_title",
+      "commit_body",
+      "findings",
+      "changed_skill_ids"
+    ]
+  },
+  "risk": {
+    "blocking": [],
+    "counts": {
+      "added": 0,
+      "deleted": 0,
+      "files": 1,
+      "modified": 1
+    },
+    "findings": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "sample_type": "synthetic",
+  "store": ".skill2loop-store",
+  "summary": {
+    "sample_count": 2,
+    "feedback_count": 5,
+    "trace_event_count": 12
+  },
+  "samples": [
+    {
+      "assigned_skill": "video-cover-maker",
+      "task_summary": "Create a video cover from candidate frames.",
+      "feedback_count": 3,
+      "review_packet": ".skill2loop-store/skills/video-cover-maker/review/review_packet.json"
+    },
+    {
+      "assigned_skill": "script-writer",
+      "task_summary": "Draft a short-form script from a brief.",
+      "feedback_count": 2,
+      "review_packet": ".skill2loop-store/skills/script-writer/review/review_packet.json"
+    }
+  ],
+  "privacy_note": "This file is synthetic. Do not commit reports generated from private transcripts without sanitization."
+}

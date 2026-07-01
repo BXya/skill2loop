@@ -1,0 +1,9 @@
+{"timestamp":"2026-06-24T09:00:00.000Z","type":"session_meta","payload":{"id":"session_cover_hook_001","timestamp":"2026-06-24T09:00:00.000Z","cwd":"/tmp/skill2loop-fixture","model":"gpt-5"}}
+{"timestamp":"2026-06-24T09:00:01.000Z","type":"event_msg","payload":{"type":"user_message","message":"帮我用 video-cover-maker 做这条 Loop Engineering 视频的封面。"}}
+{"timestamp":"2026-06-24T09:00:02.000Z","type":"event_msg","payload":{"type":"agent_message","message":"我会抽帧并优先检查脸部尺度、表情、背景干净程度，然后生成封面候选。"}}
+{"timestamp":"2026-06-24T09:00:03.000Z","type":"response_item","payload":{"type":"function_call","name":"exec_command","arguments":"{\"cmd\":\"ffmpeg -i input.mov -vf fps=1 frames/%04d.png\"}","call_id":"call_001"}}
+{"timestamp":"2026-06-24T09:00:04.000Z","type":"response_item","payload":{"type":"function_call_output","call_id":"call_001","output":"Extracted 38 candidate frames."}}
+{"timestamp":"2026-06-24T09:00:05.000Z","type":"response_item","payload":{"type":"message","role":"assistant","content":[{"type":"output_text","text":"我选了第 12 帧，因为表情自然，背景不杂，标题可以放在左侧。"}]}}
+{"timestamp":"2026-06-24T09:00:06.000Z","type":"event_msg","payload":{"type":"user_message","message":"这张脸太小，而且标题不醒目，再换一版。"}}
+{"timestamp":"2026-06-24T09:00:07.000Z","type":"event_msg","payload":{"type":"agent_message","message":"我会改用更近景的帧，减少 bullet points，并提高标题对比度。"}}
+{"timestamp":"2026-06-24T09:00:08.000Z","type":"event_msg","payload":{"type":"user_message","message":"可以了，这版通过。"}}
